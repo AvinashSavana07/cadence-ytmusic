@@ -1,6 +1,14 @@
 # Cadence
 
-A full-screen "Now Playing" view for YouTube Music, as a Chrome extension (Manifest V3).
+<p align="center">
+  <img src="store/marquee-1400x560.png" alt="Cadence — WebGL shaders, spinning vinyl and synced lyrics for YouTube Music" width="100%" />
+</p>
+
+A full-screen "Now Playing" view for YouTube Music, packaged as a zero-dependency Chrome extension (Manifest V3).
+
+## Preview
+
+![Cadence full-screen Now Playing split view with synced lyrics and adaptive WebGL background](assets/split-lyrics.png)
 
 ## Install
 1. Unzip or clone this folder.
@@ -39,4 +47,4 @@ A full-screen "Now Playing" view for YouTube Music, as a Chrome extension (Manif
 - Google/YouTube image hosts (artwork)
 
 ## Files
-`manifest.json`, `background.js`, `bg.js`, `palette.js`, `styles.js`, `content.js`, `icons/`, `package.ps1`, `PRIVACY.md`, `STORE_LISTING.md`.
+`manifest.json`, `background.js`, `bg.js`, `palette.js`, `styles.js`, `content.js`, `icons/`, `assets/`, `store/`, `site/`, `package.ps1`, `PRIVACY.md`, `STORE_LISTING.md`.
