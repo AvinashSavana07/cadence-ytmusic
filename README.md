@@ -10,6 +10,14 @@ A full-screen "Now Playing" view for YouTube Music, packaged as a zero-dependenc
 
 ![Cadence full-screen Now Playing split view with synced lyrics and adaptive WebGL background](assets/split-lyrics.png)
 
+| Cover Mode (OLED Black) | Synced Lyrics (OLED Black) |
+| :---: | :---: |
+| ![Cover Mode with OLED Black shader](assets/cover-mode.png) | ![Synced Lyrics with depth-of-field blur](assets/oled-lyrics.png) |
+
+| Up Next Queue & Search | Settings & Customization |
+| :---: | :---: |
+| ![Up Next queue with hydrated thumbnails](assets/up-next.png) | ![Settings panel with themes and audio controls](assets/settings.png) |
+
 ## Install
 1. Unzip or clone this folder.
 2. Open `chrome://extensions` and turn on **Developer mode**.
