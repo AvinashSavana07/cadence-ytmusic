@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Cadence: Immersive Now Playing for YouTube Music",
+  "short_name": "Cadence",
+  "version": "1.6.0",
+  "description": "A full-screen Now Playing view for YouTube Music with adaptive colors, an animated background and synced lyrics.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://music.youtube.com/*",
+    "https://lrclib.net/*",
+    "https://itunes.apple.com/*",
+    "https://translate.googleapis.com/*",
+    "https://*.googleusercontent.com/*",
+    "https://*.ggpht.com/*",
+    "https://i.ytimg.com/*"
+  ],
+  "background": { "service_worker": "background.js" },
+  "content_scripts": [
+    {
+      "matches": ["https://music.youtube.com/*"],
+      "js": ["styles.js", "palette.js", "bg.js", "content.js"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_title": "Open Cadence",
+    "default_icon": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+  },
+  "commands": {
+    "toggle-overlay": {
+      "suggested_key": { "default": "Alt+Shift+L" },
+      "description": "Open or close Cadence"
+    }
+  },
+  "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" }
+}
